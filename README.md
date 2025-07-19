@@ -59,3 +59,8 @@ To run a specific test, you can use
 npm run test [my test name]
 ```
 
+To check code coverage, you can use
+```bash
+npm run test:coverage
+```
+
